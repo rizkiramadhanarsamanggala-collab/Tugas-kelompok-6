@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Anggota</title>
+
+    <!-- Font Awesome untuk ikon Instagram -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(to right, #e3f2fd, #ffffff);
+            color: #333;
+            margin: 0;
+            padding: 40px 0;
+        }
+
+        .profil-container {
+            max-width: 800px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .anggota {
+            display: flex;
+            align-items: center;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            padding: 20px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .anggota:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .foto {
+            flex-shrink: 0;
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #0077b6;
+            margin-right: 20px;
+        }
+
+        .info {
+            flex-grow: 1;
+        }
+
+        .info h2 {
+            color: #0077b6;
+            margin-bottom: 8px;
+        }
+
+        .info p {
+            margin: 4px 0;
+            font-size: 15px;
+        }
+
+        .label {
+            font-weight: 600;
+        }
+
+        .instagram-link {
+            margin-top: 10px;
+            display: inline-block;
+            text-decoration: none;
+            color: #fff;
+            background-color: #E1306C;
+            padding: 8px 14px;
+            border-radius: 20px;
+            font-size: 14px;
+            transition: background 0.3s ease;
+        }
+
+        .instagram-link i {
+            margin-right: 6px;
+        }
+
+        .instagram-link:hover {
+            background-color: #c72960;
+        }
+
+        /* Bagian tambahan untuk latihan praktik */
+        .latihan-box {
+            max-width: 800px;
+            margin: 40px auto;
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .latihan-box h2 {
+            color: #005c99;
+        }
+
+        .latihan-box img,
+        .latihan-box video,
+        .latihan-box audio {
+            margin-top: 15px;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="profil-container">
+        <div class="anggota">
+            <img src="Gambar WhatsApp 2025-11-10 pukul 20.34.32_c105b2dd.jpg" alt="Foto Anggota 1" class="foto">
+            <div class="info">
+                <h2>M Ikbal Hamka Nizar</h2>
+                <p><span class="label">Tempat & Tanggal Lahir:</span> Kp. Ciparay RT02/RW05</p>
+                <p><span class="label">Desa:</span> Sarinagen</p>
+                <p><span class="label">Kecamatan:</span> Cipongkor</p>
+                <p><span class="label">Kabupaten:</span> Bandung Barat</p>
+                <a href="https://www.instagram.com/xbalescobar" target="_blank" class="instagram-link">
+                    <i class="fa-brands fa-instagram"></i> Instagram
+                </a>
+            </div>
+        </div>
+        <div class="anggota">
+            <img src="Gambar WhatsApp 2025-11-10 pukul 20.34.00_dcc03a65.jpg" alt="Foto Anggota 2" class="foto">
+            <div class="info">
+                <h2>Rizki Ramadhan</h2>
+                <p><span class="label">Alamat:</span> Bandung RT003/RW008</p>
+                <p><span class="label">Kelurahan:</span> Babakan Ciparay</p>
+                <p><span class="label">Kecamatan:</span> Babakan Ciparay</p>
+                <p><span class="label">Kota:</span> Bandung</p>
+                <a href="https://www.instagram.com/rzkrmsdn" target="_blank" class="instagram-link">
+                    <i class="fa-brands fa-instagram"></i> Instagram
+                </a>
+            </div>
+        </div>
+        <div class="anggota">
+            <img src="Gambar WhatsApp 2025-11-10 pukul 20.32.10_c2546fd0.jpg" alt="Foto Anggota 3" class="foto">
+            <div class="info">
+                <h2>M Fahkri Mansyur</h2>
+                <p><span class="label">Alamat:</span> Kp Sukamulya</p>
+                <p><span class="label">Desa:</span> Panenjoan</p>
+                <p><span class="label">Kecamatan:</span> Cicalengka</p>
+                <p><span class="label">Kota:</span> Bandung</p>
+                <a href="https://www.instagram.com/muhamadfkrimnsrrr" target="_blank" class="instagram-link">
+                    <i class="fa-brands fa-instagram"></i> Instagram
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- BAGIAN TAMBAHAN UNTUK TUGAS (sesuai gambar) -->
+    <div class="latihan-box">
+        <h2>Latihan Praktik
+        
+        </h2>
+        <br>
+
+        <h3>1. Gambar</h3>
+        <img src="Gambar WhatsApp 2025-11-17 pukul 11.33.45_de0170d0.jpg" alt="Contoh Gambar" width="300" height="200">
+
+        <h3>2. Audio</h3>
+        <audio controls>
+            <source src="Oasis - Stop Crying Your Heart Out (Lyrics).mp3" type="audio/mpeg">
+            Browser tidak mendukung audio.
+        </audio>
+
+        <h3>3. Video</h3>
+        <video width="400" controls>
+            <source src="videoplayback.mp4" type="video/mp4">
+            Browser tidak mendukung video.
+        </video>
+    </div>
+
+</body>
+</html>
